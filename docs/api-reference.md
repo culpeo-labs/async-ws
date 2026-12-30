@@ -257,7 +257,12 @@ interface WebSocketCloseInfo {
 
 ```ts
 type WebSocketState =
-  "idle" | "connecting" | "open" | "closing" | "closed" | "errored";
+  | "idle"
+  | "connecting"
+  | "open"
+  | "closing"
+  | "closed"
+  | "errored";
 ```
 
 ## Browser vs Node
